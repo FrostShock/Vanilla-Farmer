@@ -1,49 +1,63 @@
-MACRO 1 "Boots" Ability_WarStomp
+MACRO 1 "Blink" Spell_Arcane_Blink
+/script SpellStopCasting()
+/cast Blink
+END
+MACRO 2 "Boots" Ability_WarStomp
 - |cffffffff|Henchant:13644|h[Enchant Boots - Lesser Stamina]|h|r
 - |cffffffff|Henchant:13836|h[Enchant Boots - Stamina]|h|r
 - |cffffffff|Henchant:20020|h[Enchant Boots - Greater Stamina]|h|r
 END
-MACRO 2 "Bracers" Ability_Warrior_Disarm
+MACRO 3 "Bracers" Ability_Warrior_Disarm
 - |cffffffff|Henchant:13501|h[Enchant Bracer - Lesser Stamina]|h|r
 - |cffffffff|Henchant:13648|h[Enchant Bracer - Stamina]|h|r
 - |cffffffff|Henchant:13945|h[Enchant Bracer - Greater Stamina]|h|r
 END
-MACRO 3 "Camera" Spell_Arcane_ArcaneResilience
+MACRO 4 "Camera" Spell_Arcane_ArcaneResilience
 /console cameraDistanceMax 40
 END
-MACRO 4 "Camp" Spell_Holy_Renew
+MACRO 5 "Camp" Spell_Holy_Renew
 /camp 
 /script ResetInstances();
 END
-MACRO 5 "Chest" Ability_Druid_TravelForm
+MACRO 6 "Chest" Ability_Druid_TravelForm
 - |cffffffff|Henchant:13640|h[Enchant Chest - Greater Health]|h|r
 - |cffffffff|Henchant:13858|h[Enchant Chest - Superior Health]|h|r
 - |cffffffff|Henchant:13917|h[Enchant Chest - Superior Mana]|h|r
 END
-MACRO 6 "Cloak" Ability_Creature_Cursed_04
+MACRO 7 "Cloak" Ability_Creature_Cursed_04
 - |cffffffff|Henchant:13746|h[Enchant Cloak - Greater Defense]|h|r
 END
-MACRO 7 "Counterspell" Spell_Frost_IceShock
+MACRO 8 "Counterspell" Spell_Frost_IceShock
 /script SpellStopCasting()
 /cast Counterspell
 END
-MACRO 8 "Gloves" Ability_Druid_Maul
+MACRO 9 "Gloves" Ability_Druid_Maul
 - |cffffffff|Henchant:13947|h[Enchant Gloves - Riding Skill]|h|r
 - |cffffffff|Henchant:13841|h[Enchant Gloves - Advanced Mining]|h|r
 END
-MACRO 9 "Kill Counter" Ability_Creature_Cursed_01
+MACRO 10 "Kill Counter" Ability_Creature_Cursed_01
 /kc
 END
-MACRO 10 "Reset Instances" Ability_Hunter_SniperShot
+MACRO 11 "Pet Attack" Ability_BullRush
+/script PetAttack(target)
+END
+MACRO 12 "Played" Ability_Creature_Cursed_01
+/played
+END
+MACRO 13 "Reset Instances" Ability_Hunter_SniperShot
 /script ResetInstances();
 END
-MACRO 11 "Skull" Ability_Ambush
+MACRO 14 "Skull" Ability_Ambush
 /script SetRaidTarget("target", 8)
 END
-MACRO 12 "TheoryCraft" Spell_ChargePositive
+MACRO 15 "Summon" Spell_Shadow_Twilight
+Summoning  >>>  %t  <<<
+/cast Ritual of Summoning
+END
+MACRO 16 "TheoryCraft" Spell_ChargePositive
 /tc
 END
-MACRO 13 "Weapon" Ability_Hunter_AimedShot
+MACRO 17 "Weapon" Ability_Hunter_AimedShot
 - |cffffffff|Henchant:7745|h[Enchant 2H Weapon - Minor Impact]|h|r
 - |cffffffff|Henchant:7793|h[Enchant 2H Weapon - Lesser Intellect]|h|r
 END
